@@ -1,0 +1,9 @@
+CELL 10
+df['FacilitiesStr'] = df['TopFacilities'].apply(' '.join)
+-----
+CELL 11
+df['FacilitiesStr'][0]
+-----
+CELL 13
+tfidf_matrix = tfidf_vectorizer.fit_transform(df['FacilitiesStr'])
+-----
